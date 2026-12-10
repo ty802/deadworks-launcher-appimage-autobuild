@@ -8,7 +8,7 @@
     # the subdirectory that contains the Tauri application and `flake = false`
     # makes it plain source for us to build.
     deadworks = {
-      url = "github:Deadworks-net/deadworks?dir=launcher&rev=8d4880e9fae7873b05f08c96c9e7840c6e0ba20e";
+      url = "github:Deadworks-net/deadworks?dir=launcher&rev=6e2f74bffbaa8d570fbeaf2a868b85ece347bb6f";
       flake = false;
     };
 
