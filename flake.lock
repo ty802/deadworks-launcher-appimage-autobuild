@@ -36,18 +36,18 @@
       "flake": false,
       "locked": {
         "dir": "launcher",
-        "lastModified": 1797831259,
-        "narHash": "sha256-ueckZcrK8a9rKujnjltX9ia0koII1Orx7ZlYgKqJVeo=",
+        "lastModified": 1798006483,
+        "narHash": "sha256-RHP1ih5+7juTVTAhEIRe3qf+ahFLk/A8ee7CVonMSc0=",
         "owner": "Deadworks-net",
         "repo": "deadworks",
-        "rev": "3f8460fa659877eab8e35e55dc5ad2ee7ca73d9b",
+        "rev": "c38225c72fd41c902763364760b7bef6f78e0f37",
         "type": "github"
       },
       "original": {
         "dir": "launcher",
         "owner": "Deadworks-net",
         "repo": "deadworks",
-        "rev": "3f8460fa659877eab8e35e55dc5ad2ee7ca73d9b",
+        "rev": "c38225c72fd41c902763364760b7bef6f78e0f37",
         "type": "github"
       }
     },
