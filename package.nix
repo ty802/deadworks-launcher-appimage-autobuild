@@ -25,7 +25,7 @@
 
 let
   pname = "deadworks-launcher";
-  version = "0.6.2";
+  version = "0.6.3";
 
   # Bun's lockfile is text based and has no Nix fetcher, so install the
   # frontend dependencies once in a fixed-output derivation and reuse the
